@@ -8,8 +8,6 @@
 Explore interactive dashboards, real-time filtering of the dataset,
 sales analysis, delivery performance and customer insights.
 
-> Note: The website is hosted on Render's free tier.
-> Initial loading may take 50 seconds or more.
 > A portfolio-ready, end-to-end data analytics project that compares Zepto and Blinkit using Excel dashboards and a responsive, Python-powered web application.
 
 ## Project overview

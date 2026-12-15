@@ -1,7 +1,15 @@
 # Zepto vs Blinkit | Quick Commerce Analytics
 
 ![Excel](https://img.shields.io/badge/Excel-Analytics-217346?style=flat-square) ![Python](https://img.shields.io/badge/Python-Backend-3776AB?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-REST_API-009688?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=flat-square)
+## 🚀 Live Analytics Dashboard
 
+[![Live Dashboard](https://img.shields.io/badge/Launch-Live_Dashboard-8A2BE2?style=for-the-badge&logo=render&logoColor=white)](https://zepto-blinkit-analytics.onrender.com)
+
+Explore interactive dashboards, real-time filtering of the dataset,
+sales analysis, delivery performance and customer insights.
+
+> Note: The website is hosted on Render's free tier.
+> Initial loading may take 50 seconds or more.
 > A portfolio-ready, end-to-end data analytics project that compares Zepto and Blinkit using Excel dashboards and a responsive, Python-powered web application.
 
 ## Project overview

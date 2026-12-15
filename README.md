@@ -160,7 +160,9 @@ Six tests cover source counts, headline KPIs, the August category view, combined
 
 ## Presentation
 
-[Download the 13-slide PowerPoint presentation](presentation/Zepto_Blinkit_Project_Presentation.pptx). It covers objectives, data preparation, dashboard pages, platform comparison, full-stack architecture, insights and recommendations.
+## 📊 Project Presentation
+
+[Download PowerPoint Presentation – 16 Slides](presentation/Zepto_Blinkit_Zomato_Style_Presentation.pptx). It covers objectives, data preparation, dashboard pages, platform comparison, full-stack architecture, insights and recommendations.
 
 ## Author
 

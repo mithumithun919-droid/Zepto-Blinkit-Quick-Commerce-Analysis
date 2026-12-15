@@ -8,7 +8,7 @@
 Explore interactive dashboards, real-time filtering of the dataset,
 sales analysis, delivery performance and customer insights.
 
-> A portfolio-ready, end-to-end data analytics project that compares Zepto and Blinkit using Excel dashboards and a responsive, Python-powered web application.
+A portfolio-ready, end-to-end data analytics project that compares Zepto and Blinkit using Excel dashboards and a responsive, Python-powered web application.
 
 ## Project overview
 
